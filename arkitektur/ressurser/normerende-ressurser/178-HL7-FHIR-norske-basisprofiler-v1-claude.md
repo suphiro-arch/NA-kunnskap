@@ -37,7 +37,7 @@ Forpliktelsesnivået er **anbefalt**, uten rettslig forankring.
 **Ikke offentlig dokumentert:** Om det finnes konformitetstesting eller annen kontroll av at løsninger faktisk følger profilene.
 
 ## Kapabiliteter
-Grunnlag: Kapabilitetsnavn fra `arkitektur/kapabiliteter/capabilities.yaml`. Profilene er ikke rettslig forankret, og `Juridisk samhandling` er derfor ikke aktuell. `Veiledning: Utvikling og formidling av veiledning` er ikke satt, fordi ressursen er en informasjonsmodell og ikke veiledning om hvordan løsninger bygges. `Datautveksling og integrasjon: Dele data med andre` er vurdert og ikke satt: profilene gjør deling enklere, men det er løsningene som implementerer dem som deler data.
+Grunnlag: Kapabilitetsnavn fra `arkitektur/kapabiliteter/capabilities.yaml`. Profilene er ikke rettslig forankret, og `Regelverk og rettslig grunnlag` er derfor ikke aktuell. `Veiledning: Utvikling og formidling av veiledning` er ikke satt, fordi ressursen er en informasjonsmodell og ikke veiledning om hvordan løsninger bygges. `Datautveksling og integrasjon: Dele data med andre` er vurdert og ikke satt: profilene gjør deling enklere, men det er løsningene som implementerer dem som deler data.
 
 - **Informasjonsforvaltning: Informasjonsarkitektur** profilene strukturerer og modellerer grunnleggende helseinformasjon på en standardisert måte, med norske identifikatorer som fødselsnummer, D-nummer, HPR-nummer og organisasjonsnummer, og med norske kodeverk og utvidelser.
 - **Standardisering: Forvaltningsstandarder** profilene er en nasjonal tilpasning av en internasjonal standard, forvaltet i åpen prosess av HL7 Norge og med status anbefalt standard i Referansekatalogen for e-helse.

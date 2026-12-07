@@ -41,7 +41,7 @@ Forpliktelsesnivået er **anbefalt**. Det er ikke funnet rettslig forankring som
 **Deduksjon:** Etterlevelse skjer i praksis gjennom den enkelte virksomhets anskaffelsesarbeid, når SSA velges som kontraktsgrunnlag i konkurransegrunnlaget. Anbefalingen om å bruke SSA er et annet forhold enn plikten statlige virksomheter kan ha til å bruke statlige fellesavtaler gjennom den statlige innkjøpsordningen, og må ikke blandes med den.
 
 ## Kapabiliteter
-Grunnlag: Kapabilitetsnavn fra `arkitektur/kapabiliteter/capabilities.yaml`. Avtalene er ikke rettslig forankret, og de tolker eller utvikler ikke regelverk, så `Juridisk samhandling` er ikke aktuell. `Veiledning: Utvikling og formidling av veiledning` er ikke satt, fordi ressursen er kontraktsmaler og ikke veiledning om hvordan løsninger bygges.
+Grunnlag: Kapabilitetsnavn fra `arkitektur/kapabiliteter/capabilities.yaml`. Avtalene er ikke rettslig forankret, og de tolker eller utvikler ikke regelverk, så `Regelverk og rettslig grunnlag` er ikke aktuell. `Veiledning: Utvikling og formidling av veiledning` er ikke satt, fordi ressursen er kontraktsmaler og ikke veiledning om hvordan løsninger bygges.
 
 - **Standardisering: Forvaltningsstandarder** SSA er en anbefalt standard i Referansekatalogen for IT-standarder som gir offentlige virksomheter felles kontraktsvilkår i IT-anskaffelser, blant annet felles bestemmelser om rettigheter til data, tilgang til egne data og tilbakelevering av data ved avtalens slutt.
 

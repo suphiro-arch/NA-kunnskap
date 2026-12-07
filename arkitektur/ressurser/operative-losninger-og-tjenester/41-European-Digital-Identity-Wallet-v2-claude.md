@@ -195,6 +195,6 @@ Avhengigheter som ikke er kapabiliteter i denne ressursen: lommeboka henter attr
 - Lokale kilder: `arkitektur/ressurser/produktnummerering.md`, `arkitektur/kapabiliteter/capabilities.yaml`, `arkitektur/prinsipper/principles.md`, `sources/links.md`.
 
 ## Endringer fra forrige versjon
-- Lagt til kapabilitetskobling til **Tillit: Samtykke**. Architecture and Reference Framework versjon 3.0.0 fastsetter at lommeboka ber om brukerens godkjenning før enhver framvisning av attributter til et brukersted (avsnitt 6.6.3.5), og at brukeren har et dashbord med logg over delingene, med mulighet for sletteanmodning og melding til datatilsynsmyndighet (avsnitt 2.2 og 6.6.3.13). Forklaringen under kapabilitetspunktet skiller brukerens godkjenning fra samtykke som behandlingsgrunnlag, slik ARF gjør.
+- Lagt til kapabilitetskobling til **Digital tillit: Samtykke**. Architecture and Reference Framework versjon 3.0.0 fastsetter at lommeboka ber om brukerens godkjenning før enhver framvisning av attributter til et brukersted (avsnitt 6.6.3.5), og at brukeren har et dashbord med logg over delingene, med mulighet for sletteanmodning og melding til datatilsynsmyndighet (avsnitt 2.2 og 6.6.3.13). Forklaringen under kapabilitetspunktet skiller brukerens godkjenning fra samtykke som behandlingsgrunnlag, slik ARF gjør.
 - Lagt til ARF og Kommisjonens side om European Digital Identity som kilder, kontrollert 2026-10-25.
 - Øvrig tekst er uendret.

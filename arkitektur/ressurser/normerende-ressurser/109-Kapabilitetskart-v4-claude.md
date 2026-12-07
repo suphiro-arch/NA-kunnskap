@@ -41,7 +41,7 @@ Forpliktelsesnivået er **veiledende, uten rettslig forankring i kildene**.
 ## Kapabiliteter
 Grunnlag: Kapabilitetsnavn fra `arkitektur/kapabiliteter/capabilities.yaml`, vurdert mot dokumentasjonssiden for nasjonal arkitektur og Digdirs sider om arbeidet.
 
-`Informasjonsforvaltning: Datastyring` er tatt ut. Kapabiliteten gjelder forvaltning av dataressurser gjennom roller, ansvar og kvalitetsarbeid, og kartet gjør ikke det. `Veiledning: Utvikling og formidling av veiledning` er vurdert og ikke satt: kartet er en referansemodell for styring, ikke veiledning om hvordan løsninger skal bygges. Kartet har ingen rettslig forankring, og `Juridisk samhandling` er ikke aktuell.
+`Informasjonsforvaltning: Datastyring` er tatt ut. Kapabiliteten gjelder forvaltning av dataressurser gjennom roller, ansvar og kvalitetsarbeid, og kartet gjør ikke det. `Veiledning: Utvikling og formidling av veiledning` er vurdert og ikke satt: kartet er en referansemodell for styring, ikke veiledning om hvordan løsninger skal bygges. Kartet har ingen rettslig forankring, og `Regelverk og rettslig grunnlag` er ikke aktuell.
 
 - **Strategisk styring: Arkitekturstyring**
   Kartet er den felles kapabilitetsmodellen som kapabiliteten sier må forvaltes og tolkes likt av alle virksomheter, og det er grunnlaget Digdir vil bruke for å vurdere om nasjonale ressurser dekker behovene og for å prioritere gap. Definisjonen nevner forvaltning av felles metamodeller, bruk av ArchiMate og evaluering av modenhet for kapabiliteter, som er det modellen gjør.
@@ -55,7 +55,7 @@ Grunnlag: Kapabilitetsnavn fra `arkitektur/kapabiliteter/capabilities.yaml`, vur
 | Digdir, KS og kommunal sektor | Felles struktur for utvikling av nasjonal arkitektur | Metodeutvikling og caseutprøving | Digdir leder arbeidet i samarbeid med KS og kommunal sektor |
 
 ## Normerende innhold
-**Fakta:** Kartet er strukturert i tre nivåer. Den overordnede kapabiliteten er definert som evnen til å sikre samhandling, gjenbruk og strategisk retning i et nasjonalt digitalt økosystem. Hovedkapabilitetene omfatter blant annet `Strategisk styring`, `Tillit`, `Sluttbrukertjenester`, `Datautveksling og integrasjon`, `Standardisering`, `Tjenesteutvikling`, `Informasjonssikkerhet` og `Informasjonsforvaltning`. Hver kapabilitet har en kort definisjon som evne. I YAML-eksporten har hver delkapabilitet i tillegg begrunnelse, omfang fordelt på juridisk, organisatorisk, semantisk og teknisk nivå, og bidrag til sammenhengende tjenester.
+**Fakta:** Kartet er strukturert i tre nivåer. Den overordnede kapabiliteten er definert som evnen til å sikre samhandling, gjenbruk og strategisk retning i et nasjonalt digitalt økosystem. Hovedkapabilitetene omfatter blant annet `Strategisk styring`, `Digital tillit`, `Sluttbrukertjenester`, `Datautveksling og integrasjon`, `Standardisering`, `Tjenesteutvikling`, `Informasjonssikkerhet` og `Informasjonsforvaltning`. Hver kapabilitet har en kort definisjon som evne. I YAML-eksporten har hver delkapabilitet i tillegg begrunnelse, omfang fordelt på juridisk, organisatorisk, semantisk og teknisk nivå, og bidrag til sammenhengende tjenester.
 
 **Fakta:** Metoden er at kapabiliteter beskriver hva økosystemet, en sektor, en virksomhet eller et domene må kunne gjøre for å skape verdi, mens ressursene er byggeklossene som realiserer evnene. Modellen skal kunne brukes til å identifisere gap, prioritere tiltak og koble nasjonalt nivå til domenenivå.
 

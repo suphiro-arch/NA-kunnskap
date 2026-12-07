@@ -50,7 +50,7 @@ Forpliktelsesnivået er **juridisk bindende**.
 ## Kapabiliteter
 Grunnlag: Kapabilitetsnavn fra `arkitektur/kapabiliteter/capabilities.yaml`, vurdert mot forskriftsteksten i Lovdata.
 
-`Juridisk samhandling: Regelverkstolkning` er tatt ut. Kapabiliteten er evnen til å tilby felles, autoritative tolkninger av regelverk. Forskriften er selv regelverket som må tolkes, og tilbyr ingen tolkning av andre regler. Tolkningen av hvilke standarder som gjelder hvor, gjøres gjennom Referansekatalogen og Arkitektur- og standardiseringsrådets anbefalinger. `Juridisk samhandling: Regelverksutvikling` er også vurdert og ikke satt: evalueringen fra 2022 er regelverksutvikling, men den er Digdirs arbeid, ikke en egenskap ved forskriften.
+`Regelverk og rettslig grunnlag: Regelverkstolkning` er tatt ut. Kapabiliteten er evnen til å tilby felles, autoritative tolkninger av regelverk. Forskriften er selv regelverket som må tolkes, og tilbyr ingen tolkning av andre regler. Tolkningen av hvilke standarder som gjelder hvor, gjøres gjennom Referansekatalogen og Arkitektur- og standardiseringsrådets anbefalinger. `Regelverk og rettslig grunnlag: Regelverksutvikling` er også vurdert og ikke satt: evalueringen fra 2022 er regelverksutvikling, men den er Digdirs arbeid, ikke en egenskap ved forskriften.
 
 - **Standardisering: Forvaltningsstandarder** realiseres direkte. Forskriften definerer selv begrepet forvaltningsstandard i § 2 bokstav b, og §§ 4–13 fastsetter hvilke standarder som skal legges til grunn i hele forvaltningen, blant annet UTF-8, EHF og Peppol BIS, HTTP over TLS, IPv6 og HTML5.
 - **Strategisk styring: Arkitekturstyring** realiseres ved at forskriften gjør standardvalg til et forpliktende rammeverk for hele forvaltningen, inkludert kommunal sektor, og gir Arkitektur- og standardiseringsrådet rollen som rådgiver for Digdir om IT-arkitektur og IT-standarder. Kapabilitetsdefinisjonen nevner regulatoriske pålegg knyttet til åpne standarder, som er innholdet i § 14.
@@ -183,7 +183,7 @@ Svakheter, spenninger og begrensninger mot prinsippene: Den største spenningen 
 ### Analyseforbedringer
 - Forskriftsteksten er lagt til grunn paragraf for paragraf. `v2` nevnte fem av kravområdene og utelot dokumentformater, e-postvedlegg, multimedia og næringslivsskjema i §§ 4–7, § 3 om Arkitektur- og standardiseringsrådet, unntaksadgangen i § 8 og § 13 og overgangsreglene i § 16.
 - Forpliktelsesfeltet oppgir nå hjemmelen, forvaltningsloven § 15a, og skiller mellom obligatoriske krav, vurderingsplikt, unntaksadgang og de ikke-bindende anbefalingene i Referansekatalogen. `v2` omtalte forskriften som bindende i ett samlet nivå.
-- `Juridisk samhandling: Regelverkstolkning` er tatt ut. Forklaringen i `v2`, at forskriften «krever felles regelverkstolkning», beskrev at forskriften må tolkes, ikke at den tilbyr tolkning. Det er forbruk av evnen, ikke realisering.
+- `Regelverk og rettslig grunnlag: Regelverkstolkning` er tatt ut. Forklaringen i `v2`, at forskriften «krever felles regelverkstolkning», beskrev at forskriften må tolkes, ikke at den tilbyr tolkning. Det er forbruk av evnen, ikke realisering.
 - Kapabilitetsforklaringene er forankret i konkrete paragrafer, og `Arkitekturstyring` er begrunnet med § 3 og § 14.
 - Evalueringen fra 2022 er brukt med funn og anbefaling, og det er merket at oppfølgingen ikke er dokumentert.
 - `Status/Livsfase` beskriver forskriftens tilstand, ikke at den «forvaltes gjennom ordinær forskriftsprosess».

@@ -43,7 +43,7 @@ Etterlevelse skjer gjennom virksomhetsarkitektur, porteføljestyring, konseptval
 ## Kapabiliteter
 Grunnlag: Kapabilitetsnavn fra `arkitektur/kapabiliteter/capabilities.yaml`, vurdert mot prinsippene på digdir.no og Digitaliseringsrundskrivet punkt 1.11.
 
-`Standardisering: Forvaltningsstandarder` er tatt ut. Prinsipp 6 ber om bruk av standarder, men plikten til å ta i bruk nasjonale standarder følger av forskrift om IT-standarder i offentlig forvaltning og av Referansekatalogen, ikke av prinsippene. `Juridisk samhandling: Regelverksutvikling` er vurdert og ikke satt: prinsipp 3 ber virksomheter bidra til digitaliseringsvennlig regelverk, men veiledningen for hvordan det gjøres, ligger i Digitaliseringsvennlig regelverk. `Regelverkstolkning` er heller ikke satt, fordi prinsippene ikke tolker regelverk.
+`Standardisering: Forvaltningsstandarder` er tatt ut. Prinsipp 6 ber om bruk av standarder, men plikten til å ta i bruk nasjonale standarder følger av forskrift om IT-standarder i offentlig forvaltning og av Referansekatalogen, ikke av prinsippene. `Regelverk og rettslig grunnlag: Regelverksutvikling` er vurdert og ikke satt: prinsipp 3 ber virksomheter bidra til digitaliseringsvennlig regelverk, men veiledningen for hvordan det gjøres, ligger i Digitaliseringsvennlig regelverk. `Regelverkstolkning` er heller ikke satt, fordi prinsippene ikke tolker regelverk.
 
 - **Strategisk styring: Arkitekturstyring**
   Prinsippene er de felles arkitekturprinsippene kapabiliteten bygger på, og rundskrivet gjør dem forpliktende for statlig sektor med krav om begrunnede avvik. Kapabilitetsdefinisjonen nevner selv oppfølging av arkitekturkravene i Digitaliseringsrundskrivet, og det er dette kravet prinsippene utgjør.
@@ -193,7 +193,7 @@ Svakheter og spenninger: Prinsippene gir ikke alene tilstrekkelig beslutningsst�
 - `Status/Livsfase` oppgir nå versjon 3.0 fra 14. januar 2020 og endringsloggen. `v2` hadde ingen versjon.
 - `Forvaltningsmodell` bygger nå på Digdirs egen forvaltningsside: forankring i Arkitektur- og standardiseringsrådet og Skates arbeidsutvalg, og offentlig høring ved vesentlige endringer. `v2` hadde en usikkerhetsmerknad om at dette ikke var kontrollert.
 - `Normerende innhold` gjengir nå de sju prinsippene og oppbygningen av prinsippsidene, med skillet mellom minimumskrav og ytterligere anbefalinger.
-- `Standardisering: Forvaltningsstandarder` er tatt ut etter regelen fra 2026-09-25 om at å nevne et tema ikke er å realisere kapabiliteten. `Veiledning: Utvikling og formidling av veiledning` er lagt til etter regelen fra samme dag. Kapabilitetspunktene har fått fullt navn, og vurderingen av `Juridisk samhandling` er skrevet ut.
+- `Standardisering: Forvaltningsstandarder` er tatt ut etter regelen fra 2026-09-25 om at å nevne et tema ikke er å realisere kapabiliteten. `Veiledning: Utvikling og formidling av veiledning` er lagt til etter regelen fra samme dag. Kapabilitetspunktene har fått fullt navn, og vurderingen av `Regelverk og rettslig grunnlag` er skrevet ut.
 - `Relasjon til andre ressurser` har fått ressurs-ID-er. Digitaliseringsrundskrivet, Skate, forskrift om IT-standarder, Digitaliseringsvennlig regelverk og Rammeverk for Nasjonale grunndata er lagt til, og dubletten av Rammeverk for digital samhandling er fjernet. Kapabilitetsmodellen er tatt ut som relasjon fordi den ikke er omtalt i kildene om prinsippene.
 - Risikotabellen har fått rader om at versjonen er fra 2020 og om at oppfølging av avvik ikke er dokumentert.
 

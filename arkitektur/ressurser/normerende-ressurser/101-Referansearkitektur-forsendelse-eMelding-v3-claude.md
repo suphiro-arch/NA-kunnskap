@@ -41,7 +41,7 @@ Etterlevelse skjer primært gjennom arkitekturbeslutninger, kravarbeid, løsning
 ## Kapabiliteter
 Grunnlag: Kapabilitetsnavn fra `arkitektur/kapabiliteter/capabilities.yaml`, vurdert mot eMelding-dokumentet og Digdirs side om referansearkitekturer.
 
-`Standardisering: EU standarder` er vurdert og ikke koblet. eMelding bygger på EUs eDelivery, men selve eDelivery-standardene realiseres i Norge gjennom Peppol eDelivery (`OPP-001`), og eMelding omsetter dem til et nasjonalt mønster framfor å ta dem i bruk selv. Referansearkitekturen er ikke rettslig forankret, og `Juridisk samhandling` er ikke aktuell.
+`Standardisering: EU-standarder` er vurdert og ikke koblet. eMelding bygger på EUs eDelivery, men selve eDelivery-standardene realiseres i Norge gjennom Peppol eDelivery (`OPP-001`), og eMelding omsetter dem til et nasjonalt mønster framfor å ta dem i bruk selv. Referansearkitekturen er ikke rettslig forankret, og `Regelverk og rettslig grunnlag` er ikke aktuell.
 
 - **Datautveksling og integrasjon: Meldingsutveksling**
   Referansearkitekturen normerer evnen direkte. Den beskriver prosessene klargjør for melding, send melding og motta melding, med avtaler mellom avsender og mottaker, registrering av kapabiliteter, adresser og sertifikater, kryptering, signering med elektronisk segl, sporing og validering av forsendelsen. Det er de avtalte prosessene, sikkerhetskravene og kvitterings- og valideringsmekanismene definisjonen av meldingsutveksling omfatter.
@@ -174,7 +174,7 @@ Mønsteret gir svak praktisk effekt hvis det brukes uten kobling til konkrete kr
 - Selve eMelding-dokumentet er lest. `v2` bygde på samlesiden for referansearkitekturer alene. `Normerende innhold` gjengir nå avtaleformene, samhandlingsspesifikasjonene på tre nivåer, kravet om korrelering, de tre prosessene og firehjørnersmodellen med krav til ende-til-ende-kryptering.
 - `Status/Livsfase` sier nå at dokumentet er udatert og beskriver situasjonen «så langt (2020)». Aktualitet er lagt inn som risiko.
 - Forpliktelsesnivået er presisert. `v2` var riktig i substans, men skrev `anbefalt/styrende` og viste til Digdirs side for anbefalingen. `v3` navngir kilden, Digitaliseringsrundskrivet D-2/25 punkt 1.11, sier at det er en anbefaling og ikke et krav, at rundskrivet gjelder staten, og at Digdirs side viser til rundskrivet fra 2024.
-- Kapabilitetspunktene har fullt navn med hovedkapabilitet, slik at `sync-resource-metadata.py` gjenkjenner dem, og forklaringene er skrevet om mot definisjonene. `Veiledning: Utvikling og formidling av veiledning` er lagt til etter regelen fra 2026-09-25. `Standardisering: EU standarder` er vurdert og ikke koblet, med begrunnelse før lista.
+- Kapabilitetspunktene har fullt navn med hovedkapabilitet, slik at `sync-resource-metadata.py` gjenkjenner dem, og forklaringene er skrevet om mot definisjonene. `Veiledning: Utvikling og formidling av veiledning` er lagt til etter regelen fra 2026-09-25. `Standardisering: EU-standarder` er vurdert og ikke koblet, med begrunnelse før lista.
 - `Relasjon til andre ressurser` har fått ressurs-ID-er, og Digitaliseringsrundskrivet, Peppol eDelivery og ELMA er lagt til.
 
 ### Tekstlige forbedringer

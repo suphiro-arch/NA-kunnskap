@@ -200,7 +200,7 @@ KI Norge kan styrke både tillit og samordning, men bare dersom leveransene blir
 
 ### Kapabilitetsendringer
 - `Veiledning: Utvikling og formidling av veiledning` er lagt til. KI Norge utvikler og publiserer nå veiledning i eget navn gjennom `ki.norge.no`, og realiserer dermed kapabiliteten selv.
-- `Juridisk samhandling: Regelverkstolkning` er vurdert og utelatt. Den juridiske tolkningen i sandkassen hviler på Datatilsynet og Nkom som myndigheter, mens KI Norge koordinerer og formidler.
+- `Regelverk og rettslig grunnlag: Regelverkstolkning` er vurdert og utelatt. Den juridiske tolkningen i sandkassen hviler på Datatilsynet og Nkom som myndigheter, mens KI Norge koordinerer og formidler.
 
 ### Tekstlige forbedringer
 - Duplisert seksjon `Endringer fra forrige versjon` i `v2` er ryddet til én seksjon.

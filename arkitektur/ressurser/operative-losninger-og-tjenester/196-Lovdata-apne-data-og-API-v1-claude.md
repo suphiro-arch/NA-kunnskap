@@ -30,7 +30,7 @@ Lovdata er en privat stiftelse, opprettet i 1981 av Justisdepartementet og Det j
 API-et har også endepunkter for oppslag, søk, strukturert regelverk med versjoner og KI-funksjoner. Disse krever API-nøkkel og avtale med Lovdata.
 
 ## Kapabiliteter
-Lovdata er den som konsoliderer regelverket og gjør de konsoliderte tekstene tilgjengelige som åpne data. `Datautveksling og integrasjon: Dele data med andre` er vurdert og ikke satt: den åpne delen er nedlastbare datapakker, mens API-endepunktene for oppslag og spørringer krever avtale. `Juridisk samhandling: Regelverkstolkning` er vurdert og ikke satt: Lovdata konsoliderer og publiserer regelverket, men tolker det ikke.
+Lovdata er den som konsoliderer regelverket og gjør de konsoliderte tekstene tilgjengelige som åpne data. `Datautveksling og integrasjon: Dele data med andre` er vurdert og ikke satt: den åpne delen er nedlastbare datapakker, mens API-endepunktene for oppslag og spørringer krever avtale. `Regelverk og rettslig grunnlag: Regelverkstolkning` er vurdert og ikke satt: Lovdata konsoliderer og publiserer regelverket, men tolker det ikke.
 
 - **Datakilder: Åpne data** Lovdata publiserer konsoliderte, gjeldende lover og sentrale forskrifter og kunngjøringene i Norsk Lovtidend som maskinlesbare datapakker under NLOD 2.0, oppdatert hver natt og tilgjengelige for alle uten registrering.
 

@@ -43,7 +43,7 @@ Etterlevelse skjer primært gjennom arkitekturbeslutninger, kravarbeid, løsning
 ## Kapabiliteter
 Grunnlag: Kapabilitetsnavn fra `arkitektur/kapabiliteter/capabilities.yaml`, vurdert mot eOppslag-dokumentet og Digdirs side om referansearkitekturer.
 
-Referansearkitekturen normerer begge sider av oppslaget like konkret, og er derfor koblet til både `Dele data med andre` og `Bruke data fra andre`. `Tillit: Tilgangsstyring` og `Tillit: Representasjon` er ikke koblet: mønsteret beskriver hvordan tilgang og delegering skal brukes, men evnene leveres av Maskinporten (`DIGDIR-002`) og Altinn Autorisasjon (`DIGDIR-004`). Referansearkitekturen er ikke rettslig forankret, og `Juridisk samhandling` er ikke aktuell.
+Referansearkitekturen normerer begge sider av oppslaget like konkret, og er derfor koblet til både `Dele data med andre` og `Bruke data fra andre`. `Digital tillit: Tilgangsstyring` og `Digital tillit: Representasjon` er ikke koblet: mønsteret beskriver hvordan tilgang og delegering skal brukes, men evnene leveres av Maskinporten (`DIGDIR-002`) og Altinn Autorisasjon (`DIGDIR-004`). Referansearkitekturen er ikke rettslig forankret, og `Regelverk og rettslig grunnlag` er ikke aktuell.
 
 - **Datautveksling og integrasjon: Dele data med andre**
   Tilbydersiden normeres gjennom prosessene tilgjengeliggjøre data og avgi data: tilby data gjennom et API, registrere API-et i API-katalog og tilgangsstyring, inngå bruksavtale, tildele tilganger og kontrollere sikkerhetsbilletten før data avgis. Det er det definisjonen av kapabiliteten omfatter: veldokumenterte og sikre API-er som andre med lovlig grunnlag kan oppdage og gjenbruke.

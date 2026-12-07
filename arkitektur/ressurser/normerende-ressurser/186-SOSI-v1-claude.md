@@ -51,7 +51,7 @@ SOSI er en frivillig bransjestandard som ikke er nevnt med navn i lov eller fors
 Etterlevelse skjer ellers gjennom kravstilling i kartleggingskontrakter, gjennom samarbeidet i Norge digitalt og gjennom at dataeiere lager produktspesifikasjoner etter SOSI-reglene. **Ikke offentlig dokumentert i denne arbeidsøkten:** En samlet ordning for kontroll av at leverte data følger SOSI, utover kravene til godkjenning av produktspesifikasjoner.
 
 ## Kapabiliteter
-Grunnlag: Kapabilitetsnavn fra `arkitektur/kapabiliteter/capabilities.yaml`. `Juridisk samhandling` er ikke satt: kart- og planforskriften binder bruken av produktspesifikasjonene, men SOSI tolker ikke regelverket og former det ikke. `Informasjonsforvaltning: Oversikt over informasjonsmodeller` er ikke satt, fordi registrene der modellene og spesifikasjonene gjøres tilgjengelige, drives i Geonorge.
+Grunnlag: Kapabilitetsnavn fra `arkitektur/kapabiliteter/capabilities.yaml`. `Regelverk og rettslig grunnlag` er ikke satt: kart- og planforskriften binder bruken av produktspesifikasjonene, men SOSI tolker ikke regelverket og former det ikke. `Informasjonsforvaltning: Oversikt over informasjonsmodeller` er ikke satt, fordi registrene der modellene og spesifikasjonene gjøres tilgjengelige, drives i Geonorge.
 
 - **Informasjonsforvaltning: Informasjonsarkitektur** SOSI fastsetter reglene for hvordan geografisk informasjon modelleres i UML, realiseres i SOSI-format og GML og beskrives med metadata, og gir en felles objektkatalog som produktspesifikasjonene bygger på.
 - **Standardisering: Forvaltningsstandarder** SOSI er den nasjonale bransjestandarden for geografisk informasjon, utviklet og vedtatt i en egen standardiseringsprosess under Kartverket og tilpasset de internasjonale ISO 19100-standardene.

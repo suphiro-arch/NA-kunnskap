@@ -214,8 +214,8 @@ Produktet heter `Altinn.no` fra `v4`, mot `Altinn Portal` i `v1` til `v3`. Digdi
 ### Kapabilitetsendringer
 Tre koblinger er fjernet og én er lagt til. Ingen kapabilitet forsvinner fra porteføljen; alle er dekket av produktet som faktisk realiserer dem.
 
-- `Tillit: Sporbarhet og innsyn` er fjernet. Meldingshistorikk, status og arkiv ligger i `165` Arbeidsflate, som har fått koblingen.
-- `Tillit: Representasjon` og `Tillit: Tilgangsstyring` er fjernet. Fullmakter, tilgangspakker og klientadministrasjon forvaltes i `4` Altinn Autorisasjon, som har begge koblingene fra før. Portalen lenker til flaten på `am.ui.altinn.no`, men eier den ikke.
+- `Digital tillit: Sporbarhet og innsyn` er fjernet. Meldingshistorikk, status og arkiv ligger i `165` Arbeidsflate, som har fått koblingen.
+- `Digital tillit: Representasjon` og `Digital tillit: Tilgangsstyring` er fjernet. Fullmakter, tilgangspakker og klientadministrasjon forvaltes i `4` Altinn Autorisasjon, som har begge koblingene fra før. Portalen lenker til flaten på `am.ui.altinn.no`, men eier den ikke.
 - `Sluttbrukertjenester: Tjenestekjeder` er fjernet. Kapabiliteten gjelder å sette sammen, koordinere og automatisere informasjonsflyt på tvers av uavhengige tjenester. Portalen viser vei til tjenester; den kobler dem ikke sammen.
 - `Informasjonsforvaltning: Oversikt over tjenester` er lagt til. Portalen forvalter og publiserer oversikten over skjema og tjenester fra mange virksomheter, med søk. Dette var portalens mest åpenbare kapabilitet og manglet i `v3`.
 - `Sluttbrukertjenester: Sammenhengende tjenester` er beholdt, men forklaringen er skrevet om fra å gjelde innboks og tilgangsstyring til å gjelde det portalen faktisk gjør: én inngang på tvers av etatsgrenser.

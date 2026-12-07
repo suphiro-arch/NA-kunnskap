@@ -41,7 +41,7 @@ Etterlevelse skjer gjennom arkitekturbeslutninger, hendelsesmodellering, kravarb
 ## Kapabiliteter
 Grunnlag: Kapabilitetsnavn fra `arkitektur/kapabiliteter/capabilities.yaml`, vurdert mot Digdirs sider om ressursen.
 
-`Standardisering: Forvaltningsstandarder` er fjernet. Ressursen anbefaler CloudEvents og CPSV-AP-NO, men er selv beste praksis uten plass i Digitaliseringsrundskrivet, og standardvalget hører til Referansekatalogen (`DIGDIR-026`). `Informasjonsforvaltning: Oversikt over hendelser` er vurdert og ikke koblet: ressursen sier at hendelser må beskrives maskinlesbart i en katalog, men oversikten leveres av Felles datakatalog (`DIGDIR-011`). Ressursen er ikke rettslig forankret, og `Juridisk samhandling` er ikke aktuell.
+`Standardisering: Forvaltningsstandarder` er fjernet. Ressursen anbefaler CloudEvents og CPSV-AP-NO, men er selv beste praksis uten plass i Digitaliseringsrundskrivet, og standardvalget hører til Referansekatalogen (`DIGDIR-026`). `Informasjonsforvaltning: Oversikt over hendelser` er vurdert og ikke koblet: ressursen sier at hendelser må beskrives maskinlesbart i en katalog, men oversikten leveres av Felles datakatalog (`DIGDIR-011`). Ressursen er ikke rettslig forankret, og `Regelverk og rettslig grunnlag` er ikke aktuell.
 
 - **Datautveksling og integrasjon: Hendelsesdrevet**
   Ressursen normerer evnen direkte. Den definerer rollene tilbyder og konsument og mekanismen for hendelseshåndtering, beskriver tre utvekslingsmønstre (Event Notification, Event-Carried State Transfer og Event Sourcing) og to måter å få tilgang på (push til abonnenter og pull fra en hendelsesstrøm), og sier at abonnement enten er selvbetjent eller styrt gjennom tilgangsstyring.

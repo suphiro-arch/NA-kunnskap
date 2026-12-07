@@ -45,7 +45,7 @@ Forpliktelsesnivået er **veiledende**, uten rettslig forankring i kildene.
 ## Kapabiliteter
 Grunnlag: Kapabilitetsnavn fra `arkitektur/kapabiliteter/capabilities.yaml`, vurdert mot Digdirs sider om europeiske dataområder.
 
-`Datautveksling og integrasjon: Dele data med andre` og `Standardisering: Forvaltningsstandarder` er tatt ut. Den første gjelder evnen til å tilgjengeliggjøre egne data som sikre API-er, som realiseres av dataområdene og av virksomhetene som deltar, ikke av et kunnskapsgrunnlag om dem. Den andre gjelder implementering av nasjonale standarder, og kunnskapsgrunnlaget normerer ingen slike. Rettslig forankring finnes ikke, så `Juridisk samhandling` er ikke aktuell.
+`Datautveksling og integrasjon: Dele data med andre` og `Standardisering: Forvaltningsstandarder` er tatt ut. Den første gjelder evnen til å tilgjengeliggjøre egne data som sikre API-er, som realiseres av dataområdene og av virksomhetene som deltar, ikke av et kunnskapsgrunnlag om dem. Den andre gjelder implementering av nasjonale standarder, og kunnskapsgrunnlaget normerer ingen slike. Rettslig forankring finnes ikke, så `Regelverk og rettslig grunnlag` er ikke aktuell.
 
 - **Standardisering: EU-standarder** realiseres ved at kunnskapsgrunnlaget gjør de felleseuropeiske dataområdene forståelige for norske virksomheter og viser hvor norske aktører deltar. Kapabiliteten omfatter å følge med på, vurdere og prioritere europeiske standarder og referansearkitekturer for dataområder i nasjonale tiltak, og kartleggingen av norsk deltakelse er nettopp dette grunnlaget.
 
@@ -162,7 +162,7 @@ Svakheter, spenninger og begrensninger mot prinsippene: Kunnskapsgrunnlaget er s
 
 ### Analyseforbedringer
 - Ressursen er forankret i Digdirs faktiske kunnskapsgrunnlag. `v1` bygde på Interoperable Europe-samlingen `DIGITAL Building Blocks`, som omfatter eDelivery, eID, eInvoicing, eSignature, OOTS og EBSI og ikke omtaler dataområder, og på et utdrag fra repoets modellfil. Beskrivelsen var derfor en generell drøfting av dataspaces uten kilde for hva ressursen inneholder. `v2` bygger på Digdirs temaområde `Europeiske dataområder` og kartleggingen av norsk deltakelse.
-- Kapabilitetene er prøvd mot definisjonene. `Dele data med andre` og `Forvaltningsstandarder` er tatt ut, fordi et kunnskapsgrunnlag verken tilgjengeliggjør data eller implementerer nasjonale standarder. `EU standarder` er lagt til, fordi kartleggingen og temasidene er grunnlaget for å forstå og prioritere europeiske dataområder i norske tiltak.
+- Kapabilitetene er prøvd mot definisjonene. `Dele data med andre` og `Forvaltningsstandarder` er tatt ut, fordi et kunnskapsgrunnlag verken tilgjengeliggjør data eller implementerer nasjonale standarder. `EU-standarder` er lagt til, fordi kartleggingen og temasidene er grunnlaget for å forstå og prioritere europeiske dataområder i norske tiltak.
 - `Status/Livsfase` beskriver nå ressursen. `v1` omtalte ressursen som et utforskende kunnskapsgrunnlag og en ikke innført nasjonal standard, som var en vurdering av teksten mer enn av ressursen.
 - Forpliktelsesnivået er avklart etter regelen fra 2026-09-13: veiledende, uten rettslig forankring, med skillet mot forpliktelser som kan følge av dataforordningen og dataforvaltningsforordningen.
 - `Relasjon til andre ressurser` peker nå til ressurser med ressurs-ID, blant dem `Simpl`. `Nasjonal arkitektur` og `Arkitektur for hendelser` er tatt ut; ingen av kildene knytter dem til kunnskapsgrunnlaget.

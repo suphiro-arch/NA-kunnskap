@@ -45,7 +45,7 @@ Etterlevelse skjer gjennom virksomhetenes egne styringsgrep, bruk av veiledere s
 ## Kapabiliteter
 Grunnlag: Kapabilitetsnavn fra `arkitektur/kapabiliteter/capabilities.yaml`, vurdert mot Digdirs samleside for rammeverket og Digitaliseringsrundskrivet punkt 1.2.
 
-`Juridisk samhandling: Regelverkstolkning` er vurdert og ikke satt. Rammeverket er delvis forankret gjennom rundskrivet, men tilbyr ingen autoritativ tolkning av regelverk om deling og viderebruk. `Informasjonsforvaltning: Oversikt over datasett` og `Oversikt over begreper` realiseres av Felles datakatalog, som rammeverkets spesifikasjoner beskriver innholdet i.
+`Regelverk og rettslig grunnlag: Regelverkstolkning` er vurdert og ikke satt. Rammeverket er delvis forankret gjennom rundskrivet, men tilbyr ingen autoritativ tolkning av regelverk om deling og viderebruk. `Informasjonsforvaltning: Oversikt over datasett` og `Oversikt over begreper` realiseres av Felles datakatalog, som rammeverkets spesifikasjoner beskriver innholdet i.
 
 - **Informasjonsforvaltning: Datastyring**
   Rammeverket er den felles strukturen for roller, ansvar og kvalitetsarbeid som kapabiliteten beskriver. Veilederne Orden i eget hus, modenhetsmodellen, kvalitetsbeskrivelser for datasett og Internkontroll i praksis dekker ansvarsplassering, oversikt og systematisk kvalitetsarbeid, og rammeverket er det som setter dem sammen til ett løp.
@@ -172,7 +172,7 @@ Rammeverket støtter prinsippene tydelig i retning, men effekten blir svak hvis 
 ### Analyseforbedringer
 - Forpliktelsesnivået er avklart etter regelen fra 2026-09-13. `v2` kalte rammeverket «styrende og anbefalt» uten å si om det fantes hjemmel. `v3` skiller mellom rammeverket, som er anbefalt og ikke hjemlet, og kravene i Digitaliseringsrundskrivet punkt 1.2 som det er veiledning for, og som gjelder statlige virksomheter, men er anbefalinger for kommunesektoren.
 - `Normerende innhold` gjengir nå de tre gruppene av delressurser med navn. `v2` nevnte noen av dem uten å gjengi strukturen.
-- Kapabilitetspunktene har fått forklaring og fullt navn. `Veiledning: Utvikling og formidling av veiledning` er lagt til etter regelen fra 2026-09-25, fordi seks av delressursene er publiserte veiledere. `Juridisk samhandling: Regelverkstolkning` er vurdert og ikke satt.
+- Kapabilitetspunktene har fått forklaring og fullt navn. `Veiledning: Utvikling og formidling av veiledning` er lagt til etter regelen fra 2026-09-25, fordi seks av delressursene er publiserte veiledere. `Regelverk og rettslig grunnlag: Regelverkstolkning` er vurdert og ikke satt.
 - `Målgruppe og brukere` bygger nå på målgruppen Digdir selv oppgir.
 - `Relasjon til andre ressurser` har fått ressurs-ID-er, og Digitaliseringsrundskrivet, Felles informasjonsmodeller, Rammeverk for Nasjonale grunndata, Nasjonal verktøykasse for deling av data og Referansekatalogen er lagt til.
 - `P2` er tatt ut av prinsippkoblingen fordi rammeverket ikke sier noe om beslutningsnivå.

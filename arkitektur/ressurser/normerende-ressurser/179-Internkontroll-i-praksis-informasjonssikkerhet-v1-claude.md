@@ -49,7 +49,7 @@ Veiledningen er laget for offentlige virksomheter, men kan brukes av alle. Etter
 ## Kapabiliteter
 Grunnlag: Kapabilitetsnavn fra `arkitektur/kapabiliteter/capabilities.yaml`, vurdert mot styringsaktivitetene, etableringsaktivitetene og støttematerialet.
 
-`Juridisk samhandling: Regelverkstolkning` er vurdert og ikke satt. Veiledningen er hjemlet i eForvaltningsforskriften § 15 annet ledd, men den anbefaler en arbeidsmåte for å oppfylle kravet om internkontroll og gir ingen autoritativ tolkning av hva forskriften krever. `Informasjonssikkerhet: Sikring av informasjonsflyt og datautveksling` er ikke satt, fordi veiledningen gjelder styringen av informasjonssikkerhet og ikke normerer sikring av dataflyt mellom virksomheter.
+`Regelverk og rettslig grunnlag: Regelverkstolkning` er vurdert og ikke satt. Veiledningen er hjemlet i eForvaltningsforskriften § 15 annet ledd, men den anbefaler en arbeidsmåte for å oppfylle kravet om internkontroll og gir ingen autoritativ tolkning av hva forskriften krever. `Informasjonssikkerhet: Sikring av informasjonsflyt og datautveksling` er ikke satt, fordi veiledningen gjelder styringen av informasjonssikkerhet og ikke normerer sikring av dataflyt mellom virksomheter.
 
 - **Informasjonssikkerhet: Styringssystem** veiledningen beskriver selve styringssystemet: ni styringsaktiviteter fra ledelsens styring og oppfølging til måling, evaluering og revisjon, ti etableringsaktiviteter for å bygge det opp, og maler og støtteark for risikovurdering, fellessikring og ledelsens gjennomgang.
 - **Veiledning: Utvikling og formidling av veiledning** veiledningen er Digdirs publiserte og versjonerte anbefaling etter eForvaltningsforskriften § 15 annet ledd, med endringslogg, maler på bokmål og nynorsk og åpen lisens for gjenbruk.

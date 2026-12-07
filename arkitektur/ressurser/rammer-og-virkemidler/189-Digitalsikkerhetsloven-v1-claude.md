@@ -54,7 +54,7 @@ Forpliktelsesnivået er **juridisk bindende** for virksomhetene som er omfattet.
 ## Kapabiliteter
 Grunnlag: Kapabilitetsnavn fra `arkitektur/kapabiliteter/capabilities.yaml`, vurdert mot lov- og forskriftsteksten i Lovdata.
 
-`Informasjonssikkerhet: Sikring av informasjonsflyt og datautveksling` er vurdert og ikke satt. Tiltakskravene i forskriften §§ 10–12 gjelder sikkerheten i virksomhetens egne nettverk og informasjonssystemer, ikke utveksling av informasjon mellom virksomheter. `Juridisk samhandling: Regelverkstolkning` er ikke satt: loven er selv regelverket som tolkes. Veiledningen om loven gis av NSM og sektormyndighetene, blant annet gjennom Sikkert.no (`FLERE-007`).
+`Informasjonssikkerhet: Sikring av informasjonsflyt og datautveksling` er vurdert og ikke satt. Tiltakskravene i forskriften §§ 10–12 gjelder sikkerheten i virksomhetens egne nettverk og informasjonssystemer, ikke utveksling av informasjon mellom virksomheter. `Regelverk og rettslig grunnlag: Regelverkstolkning` er ikke satt: loven er selv regelverket som tolkes. Veiledningen om loven gis av NSM og sektormyndighetene, blant annet gjennom Sikkert.no (`FLERE-007`).
 
 - **Informasjonssikkerhet: Styringssystem**
   Forskriften § 6 krever at tilbydere av samfunnsviktige tjenester etablerer et dokumentert styringssystem for sikkerhet basert på anerkjente standarder, som inngår i virksomhetsstyringen og gjennomgås minst årlig for å forbedre sikkerhetsarbeidet. §§ 7 og 8 krever risikovurdering og risikohåndteringsplan som grunnlag for tiltakene.

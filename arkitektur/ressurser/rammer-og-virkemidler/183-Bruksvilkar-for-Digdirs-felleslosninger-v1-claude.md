@@ -56,7 +56,7 @@ Forpliktelsesnivået er **bindende for partene som har signert**, som standardvi
 ## Kapabiliteter
 Grunnlag: Kapabilitetsnavn fra `arkitektur/kapabiliteter/capabilities.yaml`, vurdert mot signeringsdokumentet v1.4 og bruksvilkårene v1.8.
 
-`Strategisk styring: Finansiering` er vurdert og ikke satt. Vilkårene viser til kostnadsmodellene for hver løsning og regulerer fakturering, men fastsetter verken priser eller finansieringsmodell. `Juridisk samhandling: Regelverkstolkning` og `Juridisk samhandling: Regelverksutvikling` er vurdert og ikke satt. Vilkårene er en avtale mellom forvalter og brukere, ikke regelverk eller autoritativ tolkning av regelverk. De viser til personvernregelverket og eForvaltningsforskriften, men tolker dem ikke utover å fordele behandlingsansvar for hver løsning.
+`Strategisk styring: Finansiering` er vurdert og ikke satt. Vilkårene viser til kostnadsmodellene for hver løsning og regulerer fakturering, men fastsetter verken priser eller finansieringsmodell. `Regelverk og rettslig grunnlag: Regelverkstolkning` og `Regelverk og rettslig grunnlag: Regelverksutvikling` er vurdert og ikke satt. Vilkårene er en avtale mellom forvalter og brukere, ikke regelverk eller autoritativ tolkning av regelverk. De viser til personvernregelverket og eForvaltningsforskriften, men tolker dem ikke utover å fordele behandlingsansvar for hver løsning.
 
 - **Samarbeid: Tjenesteforvaltning** Bruksvilkårene er den formelle avtalen som fastsetter roller, ansvar og tjenestenivåer mellom Digdir og brukervirksomhetene, med tilgjengelighetskrav, varslingsplikter, frakobling, behandlingsansvar og databehandlerroller for hver fellesløsning.
 

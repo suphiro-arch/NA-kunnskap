@@ -41,7 +41,7 @@ Forpliktelsesnivået er **anbefalt**, uten rettslig forankring i kildene.
 Ett av de fire alternative kravene til autoritativ kilde er at det finnes regelverk som pålegger aktører å bruke dataene. Hjemmel er altså et vurderingskriterium i rammeverket, ikke grunnlaget for selve rammeverket.
 
 ## Kapabiliteter
-Grunnlag: Kapabilitetsnavn fra `arkitektur/kapabiliteter/capabilities.yaml`, vurdert mot rammeverket på data.norge.no og Digdirs sider om nasjonale grunndata. `Juridisk samhandling: Regelverksutvikling` er vurdert og ikke koblet: rammeverket sier at arbeidet skal bidra til å identifisere juridiske barrierer, men det former ikke selv regelverk og har ingen hjemmel.
+Grunnlag: Kapabilitetsnavn fra `arkitektur/kapabiliteter/capabilities.yaml`, vurdert mot rammeverket på data.norge.no og Digdirs sider om nasjonale grunndata. `Regelverk og rettslig grunnlag: Regelverksutvikling` er vurdert og ikke koblet: rammeverket sier at arbeidet skal bidra til å identifisere juridiske barrierer, men det former ikke selv regelverk og har ingen hjemmel.
 
 - **Datakilder: Grunndata**
   Rammeverket realiserer evnen til å identifisere og formelt anerkjenne autoritative datakilder ut fra en systematisk vurdering av verdi. Kriteriene for nasjonale grunndata, grunndataoversikten og fasene fra behov til løpende forvaltning er nettopp denne vurderingen og anerkjennelsen, og ingen annen ressurs i porteføljen fastsetter kriteriene.

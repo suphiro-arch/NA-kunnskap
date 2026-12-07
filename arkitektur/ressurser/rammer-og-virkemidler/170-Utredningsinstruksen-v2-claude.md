@@ -67,7 +67,7 @@ Forpliktelsesnivået er **bindende for statlige forvaltningsorganer**, med forho
 ## Kapabiliteter
 Grunnlag: Kapabilitetsnavn fra `arkitektur/kapabiliteter/capabilities.yaml`, vurdert mot instruksen slik den ble fastsatt ved kongelig resolusjon 18. oktober 2024. Revisjonen har ikke endret kapabilitetene.
 
-`Strategisk styring: Finansiering` er vurdert og ikke satt. Kravet om samfunnsøkonomisk analyse i § 2-2 påvirker hvilke tiltak som prioriteres, men instruksen etablerer ikke noe finansielt virkemiddel. `Juridisk samhandling: Regelverkstolkning` er vurdert og ikke satt: instruksen gir regler for prosessen, ikke autoritative tolkninger av annet regelverk. Plikten i § 5-7 til å følge rettsutviklingen gjelder departementenes eget ansvar for sektorregelverket, ikke tolkning som tilbys andre. `Standardisering: EU standarder` er vurdert og ikke satt: kapittel 5 gjelder innlemmelse og gjennomføring av EØS- og Schengen-regelverk, ikke standarder.
+`Strategisk styring: Finansiering` er vurdert og ikke satt. Kravet om samfunnsøkonomisk analyse i § 2-2 påvirker hvilke tiltak som prioriteres, men instruksen etablerer ikke noe finansielt virkemiddel. `Regelverk og rettslig grunnlag: Regelverkstolkning` er vurdert og ikke satt: instruksen gir regler for prosessen, ikke autoritative tolkninger av annet regelverk. Plikten i § 5-7 til å følge rettsutviklingen gjelder departementenes eget ansvar for sektorregelverket, ikke tolkning som tilbys andre. `Standardisering: EU-standarder` er vurdert og ikke satt: kapittel 5 gjelder innlemmelse og gjennomføring av EØS- og Schengen-regelverk, ikke standarder.
 
 - **Regelverk og rettslig grunnlag: Regelverksutvikling**
   Instruksen er prosessrammen for hvordan forslag til lover og forskrifter blir til i staten. Kapittel 4 setter krav til utforming, Lovavdelingens lovtekniske gjennomgang og Regelrådets rolle, og kapittel 3 krever at regelverksforslag alltid forelegges berørte departementer og normalt sendes på høring. Kapittel 5 setter krav til når og hvordan EØS- og Schengen-regelverk skal gjennomføres i norsk rett (§ 5-6).
@@ -220,7 +220,7 @@ Spenning og begrensning: Instruksen nevner ikke digitalisering, gjenbruk eller d
 - `Formål og virkemiddelrolle`, `Forpliktelsesnivå og etterlevelse` og `Juridiske konsekvenser og handlingsrom` er oppdatert med de nye formålene i § 1-1, det utvidede virkeområdet i § 1-2 og bortfallet av kravet om beslutning av øverste leder i § 1-4 og § 3-3.
 - `Virkemiddelmekanisme` har fått EØS- og Schengen-saker som egen del, foreleggelse for Klima- og miljødepartementet og regelen om konkret vurdering av ny høring.
 - `Typiske analyse- og beslutningssituasjoner` og `Scope og avgrensning` dekker nå EØS-relevant EU-regelverk etter kapittel 5.
-- Kapabilitetene er uendret. Forklaringene viser nå også til § 5-2 og § 5-6, og `Standardisering: EU standarder` er vurdert og ikke satt.
+- Kapabilitetene er uendret. Forklaringene viser nå også til § 5-2 og § 5-6, og `Standardisering: EU-standarder` er vurdert og ikke satt.
 - `Forvaltningsmodell` beskriver prosessen bak revisjonen i 2024, og risikoen om endringsstyring gjelder omnummereringen og det endrede beslutningsnivået i stedet for manglende kjennskap til endringene.
 
 ### Tekstlige forbedringer

@@ -164,7 +164,7 @@ Spenning og begrensning: katalogen normerer, men den innfører ikke. Den gir ikk
 - At forpliktelsen graderes i tre nivåer, ikke to. `v1` beskrev bare obligatorisk og anbefalt, mens rådet også vurderer om en standard skal være til inspirasjon.
 
 ### Utfylte felt
-- `Kapabiliteter` var en ren opplisting av tre navn uten forklaring. Malen krever forklaring per kapabilitet. Feltet er fylt ut, og `Standardisering: EU standarder` er lagt til, forankret i at flere standarder er internasjonale og at obligatoriske standarder må notifiseres til ESA.
+- `Kapabiliteter` var en ren opplisting av tre navn uten forklaring. Malen krever forklaring per kapabilitet. Feltet er fylt ut, og `Standardisering: EU-standarder` er lagt til, forankret i at flere standarder er internasjonale og at obligatoriske standarder må notifiseres til ESA.
 - `Forvaltningsmodell` har fått kolonnen `Grunnlag`, slik malen krever, og en rad om at kontroll av etterlevelse ikke er dokumentert.
 - `Støtter arkitekturprinsipper` har fått `P3` og et fullt avsnitt om spenning og begrensning, framfor den ene begrensningssetningen i `v1`.
 - Merking av fakta og deduksjon, som `v1` manglet helt.

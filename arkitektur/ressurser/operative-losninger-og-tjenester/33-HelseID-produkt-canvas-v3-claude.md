@@ -195,8 +195,8 @@ HelseID er en felles tillits- og autentiseringsplattform for helse- og omsorgsse
 ## Endringer fra forrige versjon
 
 ### Analyseforbedringer
-- `Tillit: Tilgangsstyring` er lagt til. Dokumentasjonen i HelseID Selvbetjening (https://selvbetjening.nhn.no/docs, kontrollert 2026-10-25) beskriver at API-tilbydere bruker scopes for å styre hvilke klienter som har tilgang til endepunktene i API-et, at noen scopes er åpne, mens «Andre krever godkjenning fra tjenesteleverandør, mens noen blir automatisk godkjent», og at «HelseID vil sjekke om klienten har tilgang til disse scopene». Pasientens måledata viser en slik godkjenning i praksis: tilgangen konfigureres i HelseID Selvbetjening og godkjennes manuelt av tjenesten.
-- Koblingen er avgrenset til tilgang til API-er og systemer. Avgrensningen fra `v2` står: HelseID avgjør ikke tilgang til helseopplysninger, og `Tillit: Tilgangskontroll` er fortsatt ikke satt. Selvbetjeningsdokumentasjonen sier selv at «enhver tjeneste har sin egen tilgangskontroll».
+- `Digital tillit: Tilgangsstyring` er lagt til. Dokumentasjonen i HelseID Selvbetjening (https://selvbetjening.nhn.no/docs, kontrollert 2026-10-25) beskriver at API-tilbydere bruker scopes for å styre hvilke klienter som har tilgang til endepunktene i API-et, at noen scopes er åpne, mens «Andre krever godkjenning fra tjenesteleverandør, mens noen blir automatisk godkjent», og at «HelseID vil sjekke om klienten har tilgang til disse scopene». Pasientens måledata viser en slik godkjenning i praksis: tilgangen konfigureres i HelseID Selvbetjening og godkjennes manuelt av tjenesten.
+- Koblingen er avgrenset til tilgang til API-er og systemer. Avgrensningen fra `v2` står: HelseID avgjør ikke tilgang til helseopplysninger, og `Digital tillit: Tilgangskontroll` er fortsatt ikke satt. Selvbetjeningsdokumentasjonen sier selv at «enhver tjeneste har sin egen tilgangskontroll».
 - Grunnlagslinjen i `Kapabiliteter` er flyttet over kulelista.
 
 ### Tekstlige forbedringer

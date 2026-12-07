@@ -166,7 +166,7 @@ Kommuner må inngå avtaler med aktørene i Digisos-samarbeidet, og bruk av løs
 ## Endringer fra forrige versjon
 
 ### Kapabilitetsendringer
-- `Tillit: Sporbarhet og innsyn` er lagt til. Den tekniske dokumentasjonen for Fiks Digisos sier at innbyggeren får fortløpende oppdatering på saksgangen på nav.no, og at hver saksoppdatering inneholder en komplett historikk av alle tidligere hendelser. Filformatet for saksoppdateringer krever type og tidspunkt for hver hendelse. Den samme dokumentasjonen sier at NAV-ansattes spørringer mot saksopplysningene logges i Fiks Audit. Kildene beskriver ikke at søkeren får innsyn i hvilke enkeltpersoner som har behandlet eller sett saken (kilder kontrollert 2026-10-25).
+- `Digital tillit: Sporbarhet og innsyn` er lagt til. Den tekniske dokumentasjonen for Fiks Digisos sier at innbyggeren får fortløpende oppdatering på saksgangen på nav.no, og at hver saksoppdatering inneholder en komplett historikk av alle tidligere hendelser. Filformatet for saksoppdateringer krever type og tidspunkt for hver hendelse. Den samme dokumentasjonen sier at NAV-ansattes spørringer mot saksopplysningene logges i Fiks Audit. Kildene beskriver ikke at søkeren får innsyn i hvilke enkeltpersoner som har behandlet eller sett saken (kilder kontrollert 2026-10-25).
 
 ### Tekstlige forbedringer
 - Filnavnet følger det gjeldende mønsteret `NNN-Navn-vN-forfatter.md` uten `-produkt-canvas-`.

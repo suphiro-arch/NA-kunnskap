@@ -193,7 +193,7 @@ Feide er en nasjonal føderert identitets- og datadelingsløsning for utdannings
 ## Endringer fra forrige versjon
 
 ### Kapabilitetsoppdatering (2026-10-23, claude)
-- Lagt til kapabilitetskobling til **Tillit: Tilgangsstyring**. `v3` beskrev allerede at dataeier setter tilgangsnivå per datakilde i kundeportalen og godkjenner eller avslår forespørsler, men koblet bare håndhevingen av dette, gjennom Tilgangskontroll. Forvaltningen av rettighetene er nå koblet for seg. Rollene til brukerne kommer fortsatt fra vertsorganisasjonenes egne brukerkataloger og forvaltes ikke i Feide.
+- Lagt til kapabilitetskobling til **Digital tillit: Tilgangsstyring**. `v3` beskrev allerede at dataeier setter tilgangsnivå per datakilde i kundeportalen og godkjenner eller avslår forespørsler, men koblet bare håndhevingen av dette, gjennom Tilgangskontroll. Forvaltningen av rettighetene er nå koblet for seg. Rollene til brukerne kommer fortsatt fra vertsorganisasjonenes egne brukerkataloger og forvaltes ikke i Feide.
 
 ### Analyseforbedringer
 - Foresatte er skrevet inn som brukergruppe. `v2` nevnte dem ikke, og spørsmålet var om de i det hele tatt hører hjemme i beskrivelsen. Feide svarer selv på det: foresatte er en av gruppene uten Feide-identitet, og Feide har tilrettelagt for at de kan logge inn med ID-porten eller HelseID. Dette er altså ikke et fravær, men en dokumentert avgrensning med en dokumentert løsning ved siden av.
