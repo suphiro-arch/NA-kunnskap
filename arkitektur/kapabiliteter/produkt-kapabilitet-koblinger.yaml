@@ -7128,10 +7128,10 @@
         {
             "product_id": 200,
             "product_name": "uustatus.no",
-            "version": 0,
+            "version": 1,
             "author": "claude",
-            "relative_path": "arkitektur/ressurser/operative-losninger-og-tjenester/200-Uustatus-no-v0-claude.md",
-            "product_url": "https://github.com/suphiro-arch/NA-kunnskap/blob/main/arkitektur/ressurser/operative-losninger-og-tjenester/200-Uustatus-no-v0-claude.md",
+            "relative_path": "arkitektur/ressurser/operative-losninger-og-tjenester/200-Uustatus-no-v1-claude.md",
+            "product_url": "https://github.com/suphiro-arch/NA-kunnskap/blob/main/arkitektur/ressurser/operative-losninger-og-tjenester/200-Uustatus-no-v1-claude.md",
             "capabilities": [
                 {
                     "capability_id": "id-cd3b6a8989a448a2b4dfbf430a41bad4",
@@ -7141,7 +7141,17 @@
                     "subcapability_name": "Gjenbrukbare tjenester",
                     "subcapability_slug": "gjenbrukbare-tjenester",
                     "mapping_label": "Tjenesteutvikling: Gjenbrukbare tjenester",
-                    "explanation": "Leverandørportalen lar en privat leverandør dokumentere én leverandørvurdering som flere offentlige kunder kan gjenbruke i egne tilgjengelighetserklæringer og anskaffelser, i stedet for at hver virksomhet bestiller eller gjennomfører egen vurdering av samme løsning."
+                    "explanation": "Leverandørportalen lar en privat leverandør dokumentere én leverandørvurdering som flere offentlige kunder kan bruke som grunnlag for egne tilgjengelighetserklæringer, i stedet for at hver virksomhet vurderer den samme løsningen på nytt. Selve erklæringsløsningen er også en felles tjeneste: alle offentlige virksomheter bruker samme skjema og publiseringsløsning i stedet for å lage sine egne."
+                },
+                {
+                    "capability_id": "id-d7aa97e6319a492d8a1345bcaa8e154a",
+                    "capability_name": "Datakilder",
+                    "capability_slug": "datakilder",
+                    "subcapability_id": "id-db4f30a87ae84561a4058d4d264177b1",
+                    "subcapability_name": "Åpne data",
+                    "subcapability_slug": "apne-data",
+                    "mapping_label": "Datakilder: Åpne data",
+                    "explanation": "Alle ferdigstilte erklæringer publiseres som et åpent datasett i JSON, med virksomhet, ikt-løsning, samsvarsstatus og resultat for hvert enkelt krav. Datasettet er registrert på data.norge.no med lisensen CC0 og daglig oppdatering, slik at alle kan analysere status for universell utforming i offentlig sektor uten å be om tilgang."
                 }
             ]
         }
