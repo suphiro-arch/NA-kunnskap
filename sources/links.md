@@ -1,7 +1,7 @@
 # Nasjonale fellestjenester og felleskomponenter
 
 Formål: Samlet lenkeliste over nasjonale fellesløsninger, sektorkilder og relevante standarder og veiledningsressurser.
-Sist redigert: 2026-11-10.
+Sist redigert: 2026-12-07.
 
 ## Fellesløsninger
 
@@ -266,6 +266,7 @@ Sist redigert: 2026-11-10.
 - Om sykmeldingen (samarbeidspartnere): https://www.nav.no/samarbeidspartner/om-sykmeldingen (lagt til 2026-10-25)
 - Digital sykmelding og dialogmeldinger – tekniske spesifikasjoner: https://www.nav.no/samarbeidspartner/digital-sykmelding-og-dialogmeldinger-tekniske-spesifikasjoner (lagt til 2026-10-25)
 - Sykmelding for arbeidsgivere: https://www.nav.no/arbeidsgiver/sykmelding (lagt til 2026-10-25)
+- Tilgang til Navs tjenester for arbeidsgivere: https://www.nav.no/arbeidsgiver/tilganger (lagt til 2026-12-07)
 - Har blitt sykmeldt: https://www.nav.no/sykmeldt (lagt til 2026-10-28)
 
 ### KS / kommunal sektor
@@ -329,6 +330,7 @@ Sist redigert: 2026-11-10.
 - DigiFin – løsninger som tas i bruk: https://www.ks.no/fagomrader/digitalisering/styring-og-organisering/finansieringsordning-for-digitaliseringsprosjekter/digifin-losninger-tas-i-bruk/ (lagt til 2026-10-28)
 - Samstyringsstrukturen i kommunesektoren: https://www.ks.no/fagomrader/digitalisering/styring-og-organisering/samstyringsstruktur/ (lagt til 2026-10-25)
 - Regionale digitaliseringsnettverk: https://www.ks.no/fagomrader/digitalisering/styring-og-organisering/regionale-digitaliseringsnettverk/ (lagt til 2026-10-25)
+- Mandat for regionale digitaliseringsnettverk og samstyringsstrukturen: https://www.ks.no/contentassets/71c9702a6ca1484aa15d6933e10432c0/Mandat-Regionale-digitaliseringsnettverk-og-samstyringsstrukturen-280125.pdf (lagt til 2026-12-07)
 - Dette er regionale digitaliseringsnettverk: https://www.ks.no/fagomrader/digitalisering/styring-og-organisering/regionale-digitaliseringsnettverk/regionale-nettverk-og-samstyring-i-kommunesektoren/ (lagt til 2026-10-28)
 - DigiViken, regionalt digitaliseringsnettverk: https://digiviken.no/ (lagt til 2026-10-28)
 - Fiks digisos for utviklere: https://developers.fiks.ks.no/tjenester/digisos/ (lagt til 2026-10-25)
@@ -455,6 +457,7 @@ Sist redigert: 2026-11-10.
 - KUHR: https://www.helfo.no/fritt-behandlingsvalg/oppgjor-for-fbv-leverandorer (lagt til 2026-08-28)
 - KUHR: https://www.helfo.no/kontroll/Kontroll-i-Helfo (lagt til 2026-08-28)
 - MSIS: https://statistikk.fhi.no/msis/ (lagt til 2026-08-28)
+- FHI Statistikk - nøkkeltall: https://statistikk.fhi.no/nokkel/ (lagt til 2026-12-07)
 - Reseptregisteret (NorPD): https://helsedata.no/no/forvaltere/folkehelseinstituttet/legemiddelregisteret/ (lagt til 2026-08-28)
 - Reseptregisteret (NorPD): https://helsedata.no/no/forvaltere/folkehelseinstituttet/reseptbasert-legemiddelregister/ (lagt til 2026-08-28)
 - Reseptregisteret (NorPD): https://www.fhi.no/he/legemiddelregisteret/ (lagt til 2026-08-28)
@@ -544,6 +547,7 @@ Sist redigert: 2026-11-10.
 - Dette er Fellestjenester BYGG: https://www.dibk.no/verktoy-og-veivisere/andre-fagomrader/fellestjenester-bygg/dette-er-fellestjenester-bygg (lagt til 2026-10-25)
 - Fellestjenester BYGG – teknisk dokumentasjon: https://dibk.atlassian.net/wiki/spaces/FB/overview (lagt til 2026-10-25)
 - ByggNett – strategien for en digital byggsektor: https://www.dibk.no/saksbehandling-tilsyn-og-kontroll/digitalisering-av-byggesak/byggnett--strategien-for-en-digital-byggsektor (lagt til 2026-10-25)
+- Slik gjør du kommunen klar til å ta imot digitale byggesøknader: https://www.dibk.no/saksbehandling-tilsyn-og-kontroll/gjor-kommunen-din-klar-for-digitale-byggesoknader (lagt til 2026-12-07)
 - Fellestjenester plan og bygg – enklere og smartere planforslag og byggesøknader: https://www.dibk.no/saksbehandling-tilsyn-og-kontroll/digitalisering-av-byggesak/fellestjenester-plan-og-bygg--enklere-og-smartere-planforslag-og-byggesoknader (lagt til 2026-10-28)
 - Fellestjenester BYGG – digitale løsninger for plansaker og byggesøknader: https://www.dibk.no/verktoy-og-veivisere/andre-fagomrader/fellestjenester-bygg/tjenestene/tjenester-for-proffbrukere (lagt til 2026-10-28)
 
@@ -782,6 +786,7 @@ Sist redigert: 2026-11-10.
 - SSA i Referansekatalogen: https://www.digdir.no/standarder/ssa-statens-standardavtalar/1730 (lagt til 2026-10-28)
 - Hva er en SSA?: https://www.anskaffelser.no/anskaffelsesregelverk/statens-standardavtaler-ssa/hva-er-en-ssa (lagt til 2026-10-28)
 - EHF-spesifikasjoner etter tildeling: https://anskaffelser.dev/postaward/g3/spec/ (lagt til 2026-10-24)
+- EHF etter tildeling - forvaltning på GitHub: https://github.com/anskaffelser/ehf-postaward-g3 (lagt til 2026-12-07)
 - EHF Billing 3.0, norske regler: https://anskaffelser.dev/postaward/g3/spec/current/billing-3.0/norway/ (lagt til 2026-10-24)
 - EHF-spesifikasjoner før tildeling: https://anskaffelser.dev/preaward/g2/spec/ (lagt til 2026-10-24)
 - Peppol BIS Billing 3.0: https://docs.peppol.eu/poacc/billing/3.0/ (lagt til 2026-10-24)
@@ -877,6 +882,7 @@ Sist redigert: 2026-11-10.
 - Hvem gjelder Normen for: https://www.helsedirektoratet.no/normen/norm-for-informasjonssikkerhet-og-personvern-i-helse-og-omsorgssektoren/om-normen/hvem-gjelder-normen-for (lagt til 2026-10-28)
 - Oversikt over Normens krav: https://www.helsedirektoratet.no/normen/norm-for-informasjonssikkerhet-og-personvern-i-helse-og-omsorgssektoren/vedlegg/oversikt-over-normens-krav (lagt til 2026-10-28)
 - Normen - tilsluttede dokumenter: https://www.helsedirektoratet.no/digitalisering-og-e-helse/normen-personvern-og-informasjonssikkerhet/normen/normen-tilsluttede-dokumenter (lagt til 2026-10-28)
+- Normen - støttedokumenter: https://www.helsedirektoratet.no/normen/norm-for-informasjonssikkerhet-og-personvern-i-helse-og-omsorgssektoren/vedlegg/stottedokumenter (lagt til 2026-12-07)
 - Ny lov om digital sikkerhet trer i kraft: https://www.regjeringen.no/no/aktuelt/ny-lov-om-digital-sikkerhet-trer-i-kraft-i-dag/id3121009/ (lagt til 2026-10-25)
 - Vurdere personvernkonsekvenser (DPIA): https://www.datatilsynet.no/rettigheter-og-plikter/virksomhetenes-plikter/vurdere-personvernkonsekvenser/ (lagt til 2026-10-25)
 
